@@ -170,4 +170,4 @@ mpremote connect COM5 reset
 
 ## License
 
-[MIT License](LICENSE) — Made with love for **SZDIY Community**.
+[GNU General Public License v3.0 (GPL-3.0)](LICENSE) — Free Software, made with love for **SZDIY Community**.
